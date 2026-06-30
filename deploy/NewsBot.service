@@ -1,0 +1,13 @@
+[Unit]
+Description=Telegram News Digest Bot
+After=network.target
+
+[Service]
+User=root
+WorkingDirectory=/root/NewsBot
+ExecStart=/root/NewsBot/.venv/bin/python /root/NewsBot/main.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
